@@ -1,0 +1,17 @@
+{
+  "name": "gesture-control-interface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Motion-vector gesture classifier supporting swipe, wave, and dwell triggers via simulator or webcam.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/gesture-control-interface.git"
+  }
+}

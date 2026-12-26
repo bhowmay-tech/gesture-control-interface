@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Gesture Control Interface — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MINOR 10 · Human-Computer Interaction</div>
+        <h1>Gesture Control Interface</h1>
+        <p class="subtitle">Swipe, orbit, and dwell gesture recognition via interactive pad or webcam.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <div class="grid">
+          <section class="card">
+            <h2>Gesture Pad (Drag to Gesture)</h2>
+            <canvas id="pad" width="520" height="320" style="touch-action:none;cursor:crosshair"></canvas>
+            <div class="row"><button id="clearBtn" class="ghost">Clear Trail</button><span class="pill" id="lastG">Draw a swipe or circle</span></div>
+          </section>
+          <section class="card">
+            <h2>Controlled Target & Log</h2>
+            <div class="grid-3" style="margin-bottom:12px">
+              <div class="kpi"><div class="val" id="slide">1</div><div class="lbl">Active Slide</div></div>
+              <div class="kpi"><div class="val" id="zoom">100%</div><div class="lbl">Zoom Level</div></div>
+              <div class="kpi"><div class="val" id="conf">—</div><div class="lbl">Confidence</div></div>
+            </div>
+            <div id="log"></div>
+          </section>
+        </div>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · gesture-control-interface</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
